@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container dashboard">
+
+        <h1>Secure Dashboard</h1>
+
+        <h2>
+
+            Welcome {{ username }}
+
+        </h2>
+
+        <br>
+
+        <p>
+
+            Authentication Successful ✅
+
+        </p>
+
+        <p>
+
+            Session Active 🔐
+
+        </p>
+
+        <a href="/logout"
+           class="logout-btn">
+
+           Logout
+
+        </a>
+
+    </div>
+
+</body>
+
+</html>
